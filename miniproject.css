@@ -4,7 +4,7 @@
     font-family: "Open Sans", sans-serif;
 }
 .main_box{
-    background-image: url(photo.jpg);
+    background-image: url(Assets/photo.jpg);
     height:100vh;
     background-size: cover;
 }
